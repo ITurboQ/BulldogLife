@@ -1,0 +1,96 @@
+privacy policy: create it ypourself (country Nigeria)
+
+App name:
+Bulldog Life: Virtual Pet
+
+package name:
+com.bulldoglife.app
+
+category:
+Games / Simulation
+
+tags:
+virtual pet, bulldog, pet care, offline game, mood diary
+
+rating:
+Everyone (3+)
+
+Short description:
+Care for a cozy bulldog, log how your days feel, and watch your habits grow.
+
+Long description:
+A little dog. A little world. A lot of love.
+
+Choose a bulldog, give it a name, and look after it. Four things to do — feed, walk, play, rest —
+each one a heart-shaped button, each one written down. That is the whole loop, and everything else
+in the app is built out of it. The bars on your Diary are your taps. The coins in the shop are your
+taps. The streak on your Profile is the days you showed up.
+
+Once a day you also log how the day itself felt, on a scale of one to five. Over a week the two
+charts sit next to each other and start to say something: the days you looked after somebody are
+usually not the worst days you had. Nobody is scoring you on it, and nothing is shared with anyone.
+
+The wardrobe is where the coins go. Twenty-three original items across clothes, accessories, toys
+and decor — a straw hat, a rope knot, a fern in the corner of the room, a rug the dog sits on.
+Search it, filter it, sort it, star the ones you want next. Whatever you put on is on the dog the
+moment you go back to the Home screen.
+
+WHAT IS IN IT
+
+• FOUR CARE ACTIONS — feed, walk, play and rest, each on a thirty-minute cooldown so the charts
+  describe a habit rather than an afternoon of tapping.
+• TWO CHARTS FROM YOUR OWN DATA — care actions stacked per day, and a mood line from your daily
+  check-ins. Day, week and month views. Nothing is seeded, nothing is invented.
+• A WARDROBE YOU ACTUALLY WEAR — 23 items in four categories, with search, category filters, sort
+  by name or cost, and favourites.
+• SIX ORIGINAL COATS — Biscuit, Hazel, Truffle, Pebble, Peony and Olive, all drawn for this app.
+• DAILY QUESTS — four small things, checked against what you really did, ten coins each. Miss a day
+  and nothing is lost.
+• LEVELS AND STREAKS — a level from experience, a current streak and a longest streak, all computed
+  from your care log rather than stored, so the numbers cannot drift.
+• A REAL DARK MODE — a warm charcoal palette designed for the dark, not an inverted one. System,
+  light or dark, your choice.
+• CALM BY DESIGN — no bouncing, no confetti, no timers counting down at you, no notifications
+  asking you to come back.
+
+WHAT IT DOES NOT DO
+
+No account. No sign-up. No email address. No ads. No trackers. No analytics. No in-app purchases.
+Love Coins are earned by caring for your dog and cannot be bought with money. No camera, location,
+contacts or photo access.
+
+No data collection of any kind, because there is nowhere for data to go: the release build ships
+with the INTERNET permission removed from its manifest, so the app is incapable of making a network
+request at all. It asks for no device permissions at all — not one. It behaves identically in
+airplane mode, because there is no difference.
+
+Everything lives in one database file on your own phone. "Reset everything" in Profile erases it.
+
+data safety:
+  Собирается (анонимно, без аккаунта):
+  — Ничего. Приложение не собирает и не передаёт никаких данных.
+     Имя и окрас собаки, журнал ухода, ежедневные отметки настроения, купленные и надетые предметы,
+     ежедневные задания и выбор темы хранятся только в локальной базе SQLite на устройстве и
+     никогда его не покидают.
+     В release-сборке разрешение INTERNET удалено из манифеста (tools/postprebuild.js), поэтому
+     сетевые запросы физически невозможны — это проверяется в собранном AAB.
+     Разрешений устройства в собранном AAB нет ни одного. В манифесте остаётся только
+     com.bulldoglife.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION — служебное разрешение уровня
+     signature, которое AndroidX добавляет автоматически; оно действует только внутри самого
+     приложения и не даёт доступа ни к чему. Камера, микрофон, геолокация, контакты, хранилище,
+     медиафайлы, уведомления, вибрация и рекламный ID заблокированы явно в app.json.
+     Нет входа и регистрации, нет аккаунта, нет облачной синхронизации, нет сторонних SDK
+     (ни аналитики, ни рекламы, ни crash reporting).
+     Внутриигровая валюта Love Coins зарабатывается только уходом за собакой; купить её за деньги
+     нельзя, покупок внутри приложения нет, случайных наград нет.
+     Удаление данных: "Reset everything" в Profile → Your data стирает всё с устройства
+     безвозвратно.
+  НЕ собирается: имя, email, телефон, геолокация, контакты, рекламные ID.
+  Нет рекламы, нет сторонних трекеров, нет входа/регистрации.
+
+release notes:
+v1.0.0 — First release
+• Adopt a bulldog, name it, and look after it with four heart-shaped care actions
+• A diary with two charts built from your own care log and daily mood check-ins
+• A wardrobe of 23 items to unlock with coins earned by caring, plus daily quests and streaks
+• Works completely offline with no account, and the release build has no internet permission
